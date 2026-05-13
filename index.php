@@ -19,7 +19,7 @@
             <input type="password" name="password" id="password" maxlength="20" class="form-input" required><br>
 
             <label for="noMeja">No Meja :</label>
-            <input type="number" name="noMeja" id="noMeja" maxlength="20" class="form-input" required><br>
+            <input type="number" name="noMeja" id="noMeja" min="1" class="form-input" required><br>
 
             Jenis Kelamin :
                 <select name="jenisKelamin">
@@ -29,7 +29,7 @@
             <br><br>
             
             <label for="tanggalBooking">Tanggal Booking :</label>
-            <input type="date" name="tanggalBooking" id="tanggalBooking" maxlength="20" class="form-input" required><br>
+            <input type="date" name="tanggalBooking" id="tanggalBooking" class="form-input" required><br>
 
             
 
